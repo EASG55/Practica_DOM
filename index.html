@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ultra Tech - Galería dinámica</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Ultra Tech</h1>
+    </header>
+    <main class="container">
+      <section id="filters">
+        <h2>Filtros</h2>
+        <input type="text" id="search" placeholder="Buscar producto..." />
+        <label for="sort">Ordenar por:</label>
+        <select id="sort">
+          <option value="default">Por defecto</option>
+          <option value="price-asc">Precio: menor a mayor</option>
+          <option value="price-desc">Precio: mayor a menor</option>
+          <option value="stars">Mejor valorados</option>
+        </select>
+      </section>
+      <section id="product-list"></section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Ultra Tech - Proyecto DOM dinámico</p>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
